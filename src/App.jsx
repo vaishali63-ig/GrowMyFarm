@@ -3,7 +3,7 @@ import Puzzle from "./components/puzzle"
 
 function App() {
   return(
-    <div className="text-green-500">
+    <div className="w-[100%] h-[100vh]">
       <Routes>
         <Route path="/" element={<Puzzle/>} />
       </Routes>

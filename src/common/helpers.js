@@ -19,7 +19,7 @@ export const splitImage = async (imge = image,cols = 2,rows = 2)=>{
                 const ctx =  canvas.getContext("2d")
 
                 canvas.height = splitHight
-                canvas.width = splitHight
+                canvas.width = splitWidth
 
                 ctx.drawImage(
                     img,

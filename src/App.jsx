@@ -1,6 +1,7 @@
 import { Route, Routes } from "react-router"
 import Puzzle from "./components/puzzle"
 import Home from "./pages/home"
+import Guide from "./pages/guide"
 
 function App() {
   return(
@@ -8,7 +9,7 @@ function App() {
       <Routes>
         <Route path="/" element={<Home/>} />
         <Route path="/play" element={<Puzzle/>}/>
-        <Route path="/guide" element={<></>}/>
+        <Route path="/guide" element={<Guide/>}/>
       </Routes>
     </div>
   )

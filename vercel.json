@@ -1,0 +1,16 @@
+{
+    "rewrites":[
+        {
+            "source":"/",
+            "destination":"/index.html"
+        },
+        {
+            "source":"/play",
+            "destination":"/index.html"
+        },
+        {
+            "source":"/guide",
+            "destination":"/index.html"
+        }
+    ]
+}
